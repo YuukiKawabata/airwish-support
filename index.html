@@ -39,27 +39,27 @@
       <p>
         Users can report objectionable messages from the chat screen and block abusive users.
         Blocking removes the user and the conversation from the user's feed immediately and prevents future discovery or invitations from that user.
-        Reports and blocks open a prefilled email so the developer can review the inappropriate content.
+        In nearby offline chat, reports and blocks open a prefilled email so the developer can review the inappropriate content.
       </p>
     </section>
 
     <section id="privacy">
       <h2>Privacy Policy</h2>
       <p>
-        AirTalk does not create server accounts and does not collect personal data on a server.
+        Nearby offline chat does not create server accounts and does not collect personal data on a server.
         Profile data such as nickname, icon, status text, and optional avatar image is stored locally on the user's device.
         Chat messages are held in memory during the active P2P session and are cleared when the chat ends, the app goes to the background, or the user deletes local data.
       </p>
       <p>
         Profile data is shared only with the nearby peer you connect to through MultipeerConnectivity.
-        AirTalk does not use advertising tracking, analytics SDKs, or third-party data collection.
+        Nearby offline chat uses no advertising tracking or analytics SDKs.
       </p>
     </section>
 
     <section id="account-deletion">
       <h2>Account Deletion</h2>
       <p>
-        AirTalk has no server-side account. Users can delete their local AirTalk account/profile in the app:
+        Nearby offline chat has no server-side account. Users can delete their local AirTalk account/profile in the app:
         open the gear icon, tap "アカウントを削除", confirm deletion, and tap OK on the completion screen.
         This permanently deletes the profile, current conversation data, and block list from the device.
       </p>
@@ -72,12 +72,35 @@
         Users who violate these terms may be blocked by other users and reported to the developer.
       </p>
       <p>
-        AirTalk is provided as a local peer-to-peer communication tool. You are responsible for the content you send and the profile information you choose to share with nearby users.
+        Nearby chat uses local peer-to-peer communication. You are responsible for the content you send and the profile information you choose to share with nearby users.
       </p>
     </section>
 
+    <section id="online-pilot">
+      <h2>オンライン限定検証 / Online pilot</h2>
+      <h3>利用できる方</h3>
+      <h3 lang="en">Who can participate</h3>
+      <p>招待制のオンライン検証は18歳以上が対象です。相手が承認すると会話できます。嫌がらせ、脅迫、性的搾取、なりすまし、迷惑な勧誘は禁止です。</p>
+      <p lang="en">The invite-only online pilot is for people aged 18 and over. Both people must agree to chat. Harassment, threats, sexual exploitation, impersonation and unwanted solicitation are prohibited.</p>
+      <h3>保存する情報</h3>
+      <h3 lang="en">Information we keep</h3>
+      <p>Appleの利用者識別子、ニックネーム、ひとこと、同意状態を保存します。Bluetooth検出を選ぶと、署名の照合に必要な情報とすれ違いを最大24時間保持します。通知を許可すると配信用の端末トークンを登録します。</p>
+      <p lang="en">We keep your Apple user identifier, nickname, introduction and consent choices. If you enable Bluetooth encounters, encounter tokens, proofs and encounters expire within 24 hours. If you enable notifications, we register a device token for delivery.</p>
+      <p>オンラインの会話は暗号化した通信路でサーバーが中継します。中継中はサーバーで本文を読めます。本文は保存せず、双方が「また話したい」を選んだ場合につながりを保存します。</p>
+      <p lang="en">The server relays conversations over an encrypted connection and can read messages during relay. Messages are not stored. A connection is saved when both people choose Talk again.</p>
+      <h3>通報・停止・削除</h3>
+      <h3 lang="en">Reports, suspension and deletion</h3>
+      <p>相手のメニューから理由を選んで通報すると、その相手をブロックします。通報理由と当事者の識別子は90日、利用停止後の再登録を防ぐ照合情報は最大180日保持します。</p>
+      <p lang="en">Reporting a person from their menu also blocks them. We keep the report reason and participant IDs for 90 days, and a matching value used to prevent re-registration after suspension for up to 180 days.</p>
+      <p>設定の「アカウントを削除」でプロフィールとつながりを削除できます。バックアップは最大30日、Appleの認証を取り消すための暗号化された資格情報は処理完了まで最大35日残る場合があります。</p>
+      <p lang="en">Choose Delete account in settings to remove your profile and connections. Backups can remain for up to 30 days. An encrypted Apple credential can remain for up to 35 days while revocation is processed.</p>
+      <p>運用にはCloudflareを使用します。任意の通知にはAppleの配信サービスを使用します。認証時の不正利用を抑えるため、IPアドレスから作成したハッシュ値を最大24時間保持します。</p>
+      <p lang="en">Cloudflare hosts the online service. Apple delivers optional notifications. To limit sign-in abuse, the service retains a hash of the IP address for up to 24 hours.</p>
+      <p><a href="mailto:kakabata.man@gmail.com">問い合わせ / Contact support</a></p>
+    </section>
+
     <footer>
-      <p>Last updated: June 13, 2026</p>
+      <p>Last updated: November 7, 2026</p>
       <p>&copy; 2026 Yuuki Kawabata. All rights reserved.</p>
     </footer>
   </main>
